@@ -1,0 +1,31 @@
+PRUEBAS UNITARIAS – SRAAV
+
+Prueba 1:
+Registro correcto de dispositivo.
+
+Resultado:
+Exitoso.
+
+Prueba 2:
+Validación de campos vacíos.
+
+Resultado:
+Exitoso.
+
+Prueba 3:
+Visualización dinámica de dispositivos.
+
+Resultado:
+Exitoso.
+
+Prueba 4:
+Simulación de inicio de sesión.
+
+Resultado:
+Exitoso.
+
+Prueba 5:
+Integración de componentes React.
+
+Resultado:
+Exitoso.

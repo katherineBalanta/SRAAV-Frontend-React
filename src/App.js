@@ -1,6 +1,6 @@
 import './App.css';
 import { useState } from 'react';
-
+import Login from './components/Login';
 /*
   Sistema SRAAV
   Frontend desarrollado con React JS
@@ -44,6 +44,7 @@ function App() {
       <h1>SRAAV</h1>
 
       <h2>Sistema de Automatización de Audio y Video</h2>
+      <Login />
 
       <form
         className="formulario"

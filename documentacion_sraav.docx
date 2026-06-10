@@ -1,0 +1,96 @@
+DOCUMENTACIÓN TÉCNICA – SRAAV
+
+1. Nombre del proyecto
+   Sistema de Automatización de Audio y Video (SRAAV)
+
+2. Descripción
+   Aplicación web desarrollada mediante arquitectura por componentes utilizando tecnologías frontend y backend.
+
+3. Arquitectura del sistema
+
+Frontend:
+
+* React JS
+* CSS
+* JavaScript
+
+Backend:
+
+* Java Web
+* JSP
+* Servlets
+
+Control de versiones:
+
+* Git
+* GitHub
+
+4. Componentes desarrollados
+
+Módulo Login:
+Permite simular autenticación de usuarios.
+
+Módulo Registro:
+Permite registrar dispositivos de audio y video.
+
+Módulo Visualización:
+Permite visualizar dispositivos registrados dinámicamente.
+
+5. Capas del sistema
+
+Capa de presentación:
+
+* React JS
+* JSP
+
+Capa lógica:
+
+* Servlets Java
+
+Capa de datos:
+
+* Simulación de almacenamiento temporal
+
+6. Seguridad implementada
+
+* Validación básica de formularios
+* Simulación de autenticación mediante Login
+
+7. Metodología aplicada
+
+Se aplicó una metodología incremental basada en módulos reutilizables y desarrollo por componentes.
+
+8. Herramientas utilizadas
+
+* NetBeans
+* Visual Studio Code
+* Apache Tomcat
+* React JS
+* GitHub
+
+9. Pruebas realizadas
+
+* Registro de dispositivos
+* Validación de formularios
+* Visualización dinámica
+* Integración frontend y backend
+
+10. Ambiente de desarrollo
+
+Sistema operativo:
+Windows 11
+
+Servidor:
+Apache Tomcat
+
+IDE Backend:
+NetBeans
+
+IDE Frontend:
+Visual Studio Code
+
+Lenguajes:
+Java
+JavaScript
+HTML
+CSS
